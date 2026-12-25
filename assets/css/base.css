@@ -1,0 +1,284 @@
+/* Shared by every page: font, brand tokens, buttons, ribbons. */
+
+@font-face {
+  font-family: "Google Sans";
+  src: url("../fonts/google-sans-ka.woff2") format("woff2");
+  font-weight: 400 700;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: only light;
+
+  /* The two halves of the logo stand for the two sides of the marketplace. */
+  --client: #2a2bea;
+  --client-deep: #1d1ec4;
+  --free: #5f8fff;
+  --free-deep: #4b7ff8;
+
+  --ink: #15154f;
+  --ink-soft: #50517f;
+  --sky: #93b5ff;
+  --mist: #dce6ff;
+  --line: #dde2f5;
+  --field: #8487b4;
+  --error: #c2261c;
+
+  --gutter: max(20px, 5vw);
+  --wrap: 1240px;
+  --ease: cubic-bezier(0.2, 0.85, 0.2, 1);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  min-width: 0;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  scroll-padding-top: 48px;
+}
+
+body {
+  margin: 0;
+  background: #fff;
+  color: var(--ink);
+  font:
+    400 1.0625rem/1.6 "Google Sans",
+    "Noto Sans Georgian",
+    "Segoe UI",
+    system-ui,
+    sans-serif;
+  overflow-x: clip;
+  overflow-wrap: break-word;
+}
+
+h1,
+h2,
+h3,
+p,
+ul,
+ol,
+dl,
+dd,
+figure {
+  margin: 0;
+  padding: 0;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+/* Mkhedruli has deep descenders, so headings need more leading than Latin. */
+h1,
+h2 {
+  font-weight: 700;
+  line-height: 1.22;
+  text-wrap: balance;
+}
+
+h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+p,
+dd {
+  text-wrap: pretty;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+img {
+  height: auto;
+}
+
+a {
+  color: inherit;
+}
+
+:focus-visible {
+  outline: 3px solid var(--client);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+.wrap {
+  width: min(100% - 2 * var(--gutter), var(--wrap));
+  margin-inline: auto;
+}
+
+.logo {
+  display: block;
+  flex: none;
+  padding-block: 8px;
+}
+
+.logo img {
+  height: 32px;
+  width: auto;
+}
+
+/* Buttons */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 54px;
+  padding: 10px 28px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--client);
+  color: #fff;
+  font: inherit;
+  font-weight: 600;
+  line-height: 1.3;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.btn:hover {
+  background: var(--client-deep);
+}
+
+.btn:focus-visible {
+  border-radius: 999px;
+}
+
+.btn-small {
+  min-height: 44px;
+  padding-inline: 22px;
+  font-size: 1rem;
+}
+
+.btn-white {
+  background: #fff;
+  color: var(--client);
+}
+
+.btn-white:hover {
+  background: var(--mist);
+}
+
+.btn-ink {
+  background: var(--ink);
+}
+
+.btn-ink:hover {
+  background: #26267a;
+}
+
+/* Ribbons: the logo's two strokes, enlarged and lettered. */
+
+.ribbons {
+  overflow: visible;
+  font-weight: 700;
+  font-size: 21px;
+}
+
+.ribbons .band {
+  fill: none;
+  stroke-width: 53.07;
+  stroke-linecap: round;
+}
+
+.ribbons .faint {
+  opacity: 0.5;
+}
+
+.ribbons .icon {
+  fill: none;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.r-client,
+.r-free {
+  transition: translate 0.5s var(--ease);
+}
+
+.r-client .band {
+  stroke: var(--client);
+}
+
+.r-client text {
+  fill: #fff;
+}
+
+.r-client .tip {
+  fill: #fff;
+}
+
+.r-client .icon {
+  stroke: var(--client);
+}
+
+.r-free .band {
+  stroke: var(--free);
+}
+
+.r-free text {
+  fill: var(--ink);
+}
+
+.r-free .tip {
+  fill: var(--ink);
+}
+
+.r-free .icon {
+  stroke: #fff;
+}
+
+@media (max-width: 350px) {
+  :root {
+    --gutter: 14px;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  .r-client {
+    animation: hook-up 1.1s var(--ease) both;
+  }
+
+  .r-free {
+    animation: hook-down 1.1s var(--ease) both;
+  }
+
+  @keyframes hook-up {
+    from {
+      transform: translateY(125px);
+    }
+  }
+
+  @keyframes hook-down {
+    from {
+      transform: translateY(-125px);
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+  }
+}

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <clipPath id="b"><path d="M156 38H184V84C184 106 208 112 208 142V240Q208 248 200 248H140Q132 248 132 240V142C132 112 156 106 156 84Z"/></clipPath>
+    <clipPath id="g"><path d="M234 118H296C300 164 288 186 265 186C242 186 230 164 234 118Z"/></clipPath>
+  </defs>
+  <path fill="#FF7A50" d="M0 0H400V300H0Z"/>
+  <path fill="#FF9A78" d="M0 0H250L130 300H0Z"/>
+  <path fill="#E9552A" d="M0 248H400V300H0Z"/>
+  <path fill="#15154F" opacity=".22" d="M196 248H400V262H150Z"/>
+  <path fill="#15154F" opacity=".16" d="M208 248V150L400 206V248Z"/>
+  <g clip-path="url(#b)">
+    <path fill="#15154F" d="M120 30H220V260H120Z"/>
+    <path fill="#5F8FFF" opacity=".55" d="M140 30H147V260H140Z"/>
+    <path fill="#2A2BEA" d="M150 30H190V78H150Z"/>
+    <path fill="#fff" d="M120 160H220V222H120Z"/>
+    <path fill="#15154F" opacity=".14" d="M184 78H220V260H184Z"/>
+  </g>
+  <g fill="#2A2BEA"><circle cx="161" cy="178" r="5"/><circle cx="172" cy="178" r="5"/><circle cx="166.5" cy="187.5" r="5"/></g>
+  <path stroke="#2A2BEA" stroke-width="4" stroke-linecap="round" d="M150 204H183M157 213H176"/>
+  <g clip-path="url(#g)"><path fill="#fff" opacity=".45" d="M225 110H305V190H225Z"/><path fill="#8A1538" d="M225 146H305V190H225Z"/><path fill="#fff" opacity=".3" d="M240 110H248V190H240Z"/></g>
+  <path fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" d="M265 188V244M243 246H287"/>
+  <path fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" d="M44 64V34H74M326 34H356V64M356 236V266H326M74 266H44V236"/>
+</svg>

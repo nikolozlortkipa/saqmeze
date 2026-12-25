@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <clipPath id="w"><path d="M56 48H306a14 14 0 0 1 14 14V300H42V62a14 14 0 0 1 14-14Z"/></clipPath>
+    <clipPath id="p"><path d="M274 116h70a11 11 0 0 1 11 11V300H263V127a11 11 0 0 1 11-11Z"/></clipPath>
+  </defs>
+  <path fill="#2A2BEA" d="M0 0H400V300H0Z"/>
+  <path fill="#15154F" opacity=".35" d="M70 62H320a14 14 0 0 1 14 14V300H56V76a14 14 0 0 1 14-14Z"/>
+  <g clip-path="url(#w)">
+    <path fill="#fff" d="M42 48H320V300H42Z"/>
+    <path fill="#DCE6FF" d="M42 48H320V76H42Z"/>
+    <circle cx="60" cy="62" r="4.5" fill="#FF6A3D"/><circle cx="75" cy="62" r="4.5" fill="#93B5FF"/><circle cx="90" cy="62" r="4.5" fill="#5F8FFF"/>
+    <path fill="#C3D5FF" d="M42 76H320V206H42Z"/>
+    <circle cx="118" cy="120" r="19" fill="#FF6A3D"/>
+    <path fill="#93B5FF" d="M42 178L96 134L132 162L200 96L262 158L320 124V206H42Z"/>
+    <path fill="#fff" d="M200 96L172 123L188 120L200 130L214 119L229 125Z"/>
+    <path fill="#5F8FFF" d="M42 206V186L110 158L170 190L236 160L320 194V206Z"/>
+    <path fill="#15154F" d="M196 206V180L212 168L228 180V206Z"/><path fill="#FF6A3D" d="M206 188h12v18h-12Z"/>
+    <path stroke="#15154F" stroke-width="12" stroke-linecap="round" d="M68 234H186"/>
+    <path stroke="#C3D5FF" stroke-width="8" stroke-linecap="round" d="M66 256H216M66 273H176"/>
+  </g>
+  <path fill="#15154F" opacity=".35" d="M280 120h76a19 19 0 0 1 19 19V300H261V139a19 19 0 0 1 19-19Z"/>
+  <path fill="#15154F" d="M271 108h76a16 16 0 0 1 16 16V300H255V124a16 16 0 0 1 16-16Z"/>
+  <g clip-path="url(#p)">
+    <path fill="#fff" d="M263 116H355V300H263Z"/>
+    <path fill="#C3D5FF" d="M263 116H355V204H263Z"/>
+    <circle cx="287" cy="146" r="9" fill="#FF6A3D"/>
+    <path fill="#93B5FF" d="M263 186L288 160L304 174L330 146L355 172V204H263Z"/>
+    <path fill="#5F8FFF" d="M263 204V192L300 180L355 198V204Z"/>
+    <path stroke="#15154F" stroke-width="8" stroke-linecap="round" d="M277 222H327"/>
+    <path stroke="#C3D5FF" stroke-width="6" stroke-linecap="round" d="M276 238H340M276 250H318"/>
+    <path fill="#FF6A3D" d="M282 264h54a9 9 0 0 1 0 18h-54a9 9 0 0 1 0-18Z"/>
+  </g>
+</svg>

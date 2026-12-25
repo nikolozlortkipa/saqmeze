@@ -1,0 +1,811 @@
+/* Header */
+
+.top {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: #fff;
+  border-bottom: 1px solid var(--line);
+}
+
+.top .wrap {
+  display: flex;
+  align-items: center;
+  height: 72px;
+}
+
+.links {
+  display: flex;
+  gap: 4px;
+  margin-left: clamp(20px, 3vw, 48px);
+}
+
+.links a,
+.top .login {
+  padding: 10px 14px;
+  border-radius: 999px;
+  font-size: 1rem;
+  font-weight: 500;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.links a:hover,
+.top .login:hover {
+  background: var(--mist);
+}
+
+.top .login {
+  margin-left: auto;
+  margin-right: 8px;
+}
+
+.menu-button {
+  display: none;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  margin-right: -12px;
+  border: 0;
+  border-radius: 50%;
+  background: none;
+  color: inherit;
+  cursor: pointer;
+}
+
+.menu {
+  inset: 73px 0 auto;
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 12px var(--gutter) 24px;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  background: #fff;
+  color: inherit;
+  box-shadow: 0 24px 40px rgb(21 21 79 / 0.12);
+}
+
+/* iOS 16 and older have no popovers. */
+@supports not selector(:popover-open) {
+  .menu,
+  .top .menu-button {
+    display: none;
+  }
+}
+
+.menu a:not(.btn) {
+  display: block;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--line);
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.menu .btn {
+  width: 100%;
+  margin-top: 20px;
+}
+
+/* Hero */
+
+.hero {
+  display: grid;
+  grid-template-rows: 1fr auto;
+  min-height: clamp(520px, calc(100svh - 73px), 880px);
+  overflow: clip;
+}
+
+.hero-main {
+  position: relative;
+  display: grid;
+  align-items: center;
+}
+
+.hero-text {
+  width: 52%;
+  padding-block: 48px;
+  container-type: inline-size;
+}
+
+.hero h1 {
+  font-size: min(3.25rem, calc(100cqi / 11.6));
+}
+
+.hero h1 span {
+  display: block;
+}
+
+.hero p {
+  max-width: 31em;
+  margin-top: 20px;
+  color: var(--ink-soft);
+  font-size: 1.1875rem;
+}
+
+.hero .ribbons {
+  position: absolute;
+  top: 0;
+  right: 0;
+  height: 100%;
+  max-width: 46%;
+}
+
+/* On phones the ribbons have visible round ends; on wide screens they run off the edges. */
+.short {
+  display: none;
+}
+
+.doors {
+  container-type: inline-size;
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.door {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 112px;
+  padding: 20px 48px;
+  font-size: clamp(1.0625rem, 0.75rem + 1.1vw, 1.625rem);
+  font-weight: 700;
+  line-height: 1.35;
+  text-decoration: none;
+  transition: background-color 0.2s;
+}
+
+.door svg {
+  flex: none;
+  width: 1.5em;
+  transition: transform 0.3s var(--ease);
+}
+
+.door:hover svg {
+  transform: translateX(8px);
+}
+
+.door:focus-visible {
+  outline-color: #fff;
+  outline-offset: -8px;
+  border-radius: 12px;
+}
+
+.door-client {
+  padding-left: max(var(--gutter), calc((100cqi - var(--wrap)) / 2));
+  background: var(--client);
+  color: #fff;
+}
+
+.door-client:hover {
+  background: var(--client-deep);
+}
+
+.door-free {
+  padding-right: max(var(--gutter), calc((100cqi - var(--wrap)) / 2));
+  background: var(--free);
+}
+
+.door-free:focus-visible {
+  outline-color: var(--ink);
+}
+
+/* Pointing at a side pulls its ribbon tight. */
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .hero:has(.door-client:hover) .r-client {
+    translate: 0 -7px;
+  }
+
+  .hero:has(.door-free:hover) .r-free {
+    translate: 0 7px;
+  }
+}
+
+/* Sections */
+
+.block {
+  padding-block: clamp(64px, 8vw, 112px);
+}
+
+.block h2 {
+  font-size: clamp(1.75rem, 1.2rem + 2.2vw, 2.75rem);
+}
+
+.lead {
+  max-width: 34em;
+  margin-top: 12px;
+  color: var(--ink-soft);
+  font-size: 1.125rem;
+}
+
+/* Categories: arches facing up and down, like the logo's strokes */
+
+.frieze {
+  display: grid;
+  grid-template-columns: repeat(8, minmax(0, 1fr));
+  gap: clamp(8px, 0.9vw, 14px);
+  width: min(100% - 32px, 1560px);
+  margin: 40px auto 0;
+}
+
+.frieze li {
+  container-type: inline-size;
+}
+
+.arch {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  height: 100%;
+  min-height: 360px;
+  padding: 13cqi 8cqi 26px;
+  border-radius: 50cqi 50cqi 28px 28px;
+  text-align: center;
+}
+
+.arch.down {
+  flex-direction: column-reverse;
+  padding: 26px 8cqi 13cqi;
+  border-radius: 28px 28px 50cqi 50cqi;
+}
+
+.arch img {
+  width: 78cqi;
+}
+
+/* Room for three lines, so titles line up from tile to tile. */
+.arch div {
+  min-height: 6.1rem;
+}
+
+.arch h3 {
+  font-size: min(1.125rem, 10.8cqi);
+}
+
+.arch p {
+  margin-top: 6px;
+  font-size: 0.9375rem;
+  line-height: 1.45;
+}
+
+.on-client {
+  background: var(--client);
+  color: #fff;
+}
+
+.on-mist {
+  background: var(--mist);
+}
+
+.on-free {
+  background: var(--free);
+}
+
+.on-ink {
+  background: var(--ink);
+  color: #fff;
+}
+
+/* Services */
+
+.services {
+  padding-top: 0;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 32px 20px;
+  margin-top: 40px;
+}
+
+.cards li {
+  display: flex;
+  flex-direction: column;
+}
+
+.cards img {
+  width: 100%;
+  border-radius: 24px;
+}
+
+.cards h3 {
+  flex: 1;
+  margin-top: 18px;
+}
+
+.cards p {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 14px;
+  margin-top: 6px;
+  color: var(--ink-soft);
+}
+
+.cards strong {
+  color: var(--ink);
+}
+
+.note {
+  margin-top: 32px;
+  color: var(--ink-soft);
+  font-size: 0.9375rem;
+}
+
+/* Freelancers */
+
+.sell {
+  background: var(--free);
+}
+
+.sell .wrap {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.92fr);
+  gap: clamp(40px, 6vw, 96px);
+  align-items: center;
+}
+
+.sell dl {
+  display: grid;
+  gap: 22px;
+  margin: 32px 0 40px;
+}
+
+.sell dt {
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.sell dd {
+  max-width: 32em;
+  margin-top: 4px;
+}
+
+.board {
+  padding: clamp(20px, 2.4vw, 36px);
+  border-radius: 32px;
+  background: #fff;
+}
+
+.board figcaption {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.board li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 2px 16px;
+  padding-block: 18px;
+  border-bottom: 1px solid var(--line);
+}
+
+.board li strong {
+  grid-row: span 2;
+  font-size: 1.25rem;
+}
+
+.board .state {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--ink-soft);
+  font-size: 0.9375rem;
+}
+
+.board .state::before {
+  content: "";
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--dot);
+}
+
+.board .sum {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding-top: 20px;
+  font-weight: 600;
+}
+
+.board .sum strong {
+  font-size: 2.25rem;
+  line-height: 1.1;
+}
+
+/* How it works: one deal seen from both sides, joined by a white seam */
+
+.how {
+  padding-bottom: 0;
+}
+
+.deal {
+  --seam: 16px;
+  --unit: calc(var(--seam) / 14.57);
+  --aside: clamp(28px, 4vw, 64px);
+  container-type: inline-size;
+  margin-top: 40px;
+  overflow: clip;
+  background: linear-gradient(
+    90deg,
+    var(--client) calc(50% - var(--seam) / 2),
+    #fff 0 calc(50% + var(--seam) / 2),
+    var(--free) 0
+  );
+}
+
+.deal-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 380px minmax(0, 1fr);
+  column-gap: var(--aside);
+  padding-block: 28px;
+}
+
+.deal .mine {
+  color: #fff;
+  text-align: right;
+}
+
+.deal-row .side {
+  padding-top: 8px;
+}
+
+.deal-row h3 {
+  font-size: 1.375rem;
+}
+
+.deal-row .side p {
+  margin-top: 6px;
+}
+
+.roles {
+  padding-block: 56px 20px;
+  font-size: clamp(1.0625rem, 0.7rem + 2vw, 2rem);
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.thing {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  min-height: 112px;
+  padding: 14px;
+  border-radius: 28px;
+  background: #fff;
+  line-height: 1.4;
+}
+
+.thing img {
+  width: 112px;
+  border-radius: 16px;
+}
+
+.thing .badge {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 84px;
+  height: 84px;
+  border-radius: 18px;
+  background: var(--mist);
+  color: var(--client);
+}
+
+.thing .badge-done {
+  background: var(--client);
+}
+
+.thing b {
+  display: block;
+  font-size: 1.125rem;
+}
+
+.thing span {
+  color: var(--ink-soft);
+}
+
+.deal-end {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  min-height: calc(256 * var(--unit) + 64px);
+  align-items: center;
+  margin-top: 56px;
+}
+
+.seam {
+  position: absolute;
+  bottom: 0;
+  left: calc(50% - 60.35 * var(--unit));
+  width: calc(256 * var(--unit));
+  max-width: none;
+  overflow: visible;
+}
+
+.ask {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.ask.mine {
+  align-items: flex-end;
+}
+
+.ask h2 {
+  font-size: clamp(1.75rem, 1.1rem + 2.4vw, 3rem);
+}
+
+.ask p {
+  margin: 8px 0 24px;
+  font-size: 1.125rem;
+}
+
+/* The text columns continue the ones above: past half a card and the gap. */
+.ask-client {
+  padding-left: var(--gutter);
+  padding-right: calc(190px + var(--aside));
+}
+
+.ask-free {
+  padding-left: calc(190px + var(--aside));
+  padding-right: var(--gutter);
+}
+
+.ask-client :focus-visible {
+  outline-color: #fff;
+}
+
+/* Footer */
+
+.foot {
+  padding-block: 40px;
+  color: var(--ink-soft);
+  text-align: center;
+}
+
+/* Tablets */
+
+@media (max-width: 1279px) {
+  .frieze {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    width: min(100% - 2 * var(--gutter), var(--wrap));
+  }
+}
+
+@media (max-width: 1080px) {
+  .links {
+    display: none;
+  }
+
+  .menu-button {
+    display: grid;
+    margin-left: 4px;
+  }
+
+  .cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .deal-row {
+    grid-template-columns: minmax(0, 1fr) 300px minmax(0, 1fr);
+  }
+
+  .thing img {
+    width: 84px;
+    height: 84px;
+    object-fit: cover;
+  }
+
+  .ask-client {
+    padding-right: calc(150px + var(--aside));
+  }
+
+  .ask-free {
+    padding-left: calc(150px + var(--aside));
+  }
+}
+
+@media (max-width: 860px) {
+  /* Buttons come straight after the text, and the indigo ribbon hangs from its button. */
+  .hero {
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+  }
+
+  .hero-main {
+    display: contents;
+  }
+
+  .hero-text {
+    order: -1;
+    width: auto;
+    padding: 44px var(--gutter) 32px;
+  }
+
+  .hero .ribbons {
+    order: 1;
+    position: static;
+    width: min(76vw, 380px);
+    height: auto;
+    max-width: none;
+    margin: 0 auto 44px;
+  }
+
+  .hero h1 {
+    font-size: min(3.25rem, calc(100cqi / 10.7));
+  }
+
+  .hero .long {
+    display: none;
+  }
+
+  .hero .short {
+    display: inline;
+  }
+
+  .door {
+    min-height: 96px;
+    padding: 18px var(--gutter);
+  }
+
+  .sell .wrap {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  /* Each step: the shared card on top, the two sides below it. */
+  .deal {
+    --seam: 10px;
+  }
+
+  .deal-row {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 18px calc(var(--seam) + 2 * var(--gutter));
+    padding-block: 22px;
+  }
+
+  .deal .mine {
+    text-align: left;
+  }
+
+  .deal-row .side {
+    padding-top: 0;
+  }
+
+  .roles span {
+    display: none;
+  }
+
+  .roles {
+    padding-block: 40px 14px;
+  }
+
+  .thing {
+    grid-column: 1 / -1;
+    order: -1;
+    width: min(100%, 380px);
+    margin-inline: auto;
+  }
+
+  .deal-end {
+    align-items: stretch;
+    margin-top: 28px;
+    padding-top: 28px;
+    padding-bottom: calc(256 * var(--unit) + 44px);
+  }
+
+  .ask-client.mine {
+    align-items: flex-start;
+    padding-right: calc(var(--seam) / 2 + var(--gutter));
+  }
+
+  .ask .btn {
+    margin-top: auto;
+  }
+
+  .ask-free {
+    padding-left: calc(var(--seam) / 2 + var(--gutter));
+  }
+}
+
+/* Phones */
+
+@media (max-width: 600px) {
+  .top .wrap {
+    height: 64px;
+  }
+
+  .top .join {
+    display: none;
+  }
+
+  .logo img {
+    height: 28px;
+  }
+
+  .menu {
+    inset-block-start: 65px;
+  }
+
+  .hero p,
+  .lead {
+    font-size: 1.0625rem;
+  }
+
+  .door {
+    gap: 8px;
+    padding-right: 14px;
+    font-size: 1rem;
+  }
+
+  .frieze {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .arch {
+    min-height: 300px;
+  }
+
+  .cards {
+    gap: 28px 14px;
+  }
+
+  .cards img {
+    border-radius: 18px;
+  }
+
+  .cards h3 {
+    margin-top: 12px;
+    font-size: 1.0625rem;
+  }
+
+  .cards p {
+    column-gap: 10px;
+    font-size: 0.9375rem;
+  }
+
+  .deal-row h3 {
+    font-size: 1.0625rem;
+  }
+
+  .deal-row .side p,
+  .ask p {
+    font-size: 1rem;
+    line-height: 1.5;
+  }
+
+  .ask .btn {
+    padding-inline: 12px;
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 350px) {
+  .door svg {
+    display: none;
+  }
+
+  .cards {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .deal-row .side p,
+  .ask p,
+  .ask .btn {
+    font-size: 0.9375rem;
+  }
+}

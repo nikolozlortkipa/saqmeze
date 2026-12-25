@@ -1,0 +1,415 @@
+<!doctype html>
+<html lang="ka">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Saqmeze | ფრილანსერების პლატფორმა</title>
+    <meta
+      name="description"
+      content="ქართული პლატფორმა დამკვეთებისა და ფრილანსერებისთვის. შეუკვეთე სერვისი ან დაამატე შენი და მიიღე შეკვეთები."
+    />
+    <meta name="color-scheme" content="only light" />
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="icon" href="brand/favicon.ico" sizes="32x32" />
+    <link rel="icon" href="brand/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="brand/png/apple-touch-icon.png" />
+    <link rel="stylesheet" href="assets/css/base.css" />
+    <link rel="stylesheet" href="assets/css/landing.css" />
+  </head>
+  <body>
+    <header class="top">
+      <div class="wrap">
+        <a class="logo" href="index.html"><img src="brand/logo-latin.svg" width="168" height="32" alt="Saqmeze" /></a>
+        <nav class="links" aria-label="მთავარი მენიუ">
+          <a href="#categories">კატეგორიები</a>
+          <a href="#freelancers">ფრილანსერებისთვის</a>
+          <a href="#how">როგორ მუშაობს</a>
+        </nav>
+        <a class="login" href="login.html">შესვლა</a>
+        <a class="btn btn-small join" href="register.html">რეგისტრაცია</a>
+        <button class="menu-button" type="button" popovertarget="menu" aria-label="მენიუ">
+          <svg
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2.4"
+            stroke-linecap="round"
+            aria-hidden="true"
+          >
+            <path d="M4 8h16M4 16h16" />
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <nav class="menu" id="menu" popover aria-label="მენიუ">
+      <a href="#categories">კატეგორიები</a>
+      <a href="#freelancers">ფრილანსერებისთვის</a>
+      <a href="#how">როგორ მუშაობს</a>
+      <a href="login.html">შესვლა</a>
+      <a class="btn" href="register.html">რეგისტრაცია</a>
+    </nav>
+
+    <main>
+      <section class="hero">
+        <div class="hero-main wrap">
+          <div class="hero-text">
+            <h1><span>იპოვე ფრილანსერი.</span> <span>იპოვე საქმე.</span></h1>
+            <p>
+              შეადარე ფრილანსერების ნამუშევრები და ფასები. თუ თავად ხარ ფრილანსერი, დაამატე შენი სერვისი და მიიღე
+              შეკვეთები.
+            </p>
+          </div>
+
+          <svg
+            class="ribbons"
+            viewBox="0 -40 256 336"
+            role="img"
+            aria-label="ორი ლენტი ერთმანეთს ებმის. ერთზე წერია: ლოგო მჭირდება. მეორეზე: დიზაინერი ვარ."
+          >
+            <defs>
+              <path id="path-client" d="M26.54-42V161.82A67.64 67.64 0 0 0 161.82 161.82V94.18" />
+              <path id="path-free" d="M94.18 161.82V94.18A67.64 67.64 0 0 1 229.46 94.18V300" />
+            </defs>
+            <g class="r-client">
+              <path class="band long" d="M26.54-400V161.82A67.64 67.64 0 0 0 161.82 161.82V94.18" />
+              <use class="band short" href="#path-client" />
+              <text class="faint" dy="6">
+                <textPath href="#path-client" startOffset="104" text-anchor="middle">ფოტო მჭირდება</textPath>
+              </text>
+              <text dy="6">
+                <textPath href="#path-client" startOffset="310" text-anchor="middle">ლოგო მჭირდება</textPath>
+              </text>
+              <circle class="tip" cx="161.82" cy="94.18" r="19" />
+              <path
+                class="icon"
+                transform="translate(149.82 82.18)"
+                d="M5 9h11v5a4 4 0 0 1-4 4H9a4 4 0 0 1-4-4zM16 10.5h1a2.3 2.3 0 0 1 0 4.6h-1M8.5 3.5v2M12.5 3.5v2"
+              />
+            </g>
+            <g class="r-free">
+              <path class="band long" d="M94.18 161.82V94.18A67.64 67.64 0 0 1 229.46 94.18V650" />
+              <use class="band short" href="#path-free" />
+              <text dy="6">
+                <textPath href="#path-free" startOffset="174" text-anchor="middle">დიზაინერი ვარ</textPath>
+              </text>
+              <text class="faint" dy="6">
+                <textPath href="#path-free" startOffset="374" text-anchor="middle">ფოტოგრაფი ვარ</textPath>
+              </text>
+              <circle class="tip" cx="94.18" cy="161.82" r="19" />
+              <path
+                class="icon"
+                transform="translate(82.18 149.82)"
+                d="M12 20.5L6.5 11.5L9 4.5h6l2.5 7zM12 20.5v-7.5M12 10.2v.1"
+              />
+            </g>
+          </svg>
+        </div>
+
+        <div class="doors">
+          <a class="door door-client" href="register.html">
+            ფრილანსერს ვეძებ
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.6"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M3 12h17M13 5l7 7-7 7" />
+            </svg>
+          </a>
+          <a class="door door-free" href="register.html">
+            ფრილანსერი ვარ
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.6"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M3 12h17M13 5l7 7-7 7" />
+            </svg>
+          </a>
+        </div>
+      </section>
+
+      <section class="block" id="categories">
+        <h2 class="wrap">რა გჭირდება?</h2>
+        <ul class="frieze">
+          <li>
+            <div class="arch on-client">
+              <img src="assets/img/letters/design.svg" width="880" height="880" alt="" />
+              <div>
+                <h3>დიზაინი</h3>
+                <p>ლოგო, ბანერი, შეფუთვა</p>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div class="arch down on-mist">
+              <img src="assets/img/letters/code.svg" width="880" height="880" alt="" />
+              <div>
+                <h3>პროგრამირება</h3>
+                <p>საიტი, აპლიკაცია, ბოტი</p>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div class="arch on-free">
+              <img src="assets/img/letters/marketing.svg" width="880" height="880" alt="" />
+              <div>
+                <h3>მარკეტინგი</h3>
+                <p>რეკლამა, სოციალური ქსელები</p>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div class="arch down on-ink">
+              <img src="assets/img/letters/text.svg" width="880" height="960" alt="" />
+              <div>
+                <h3>ტექსტები</h3>
+                <p>სტატია, პოსტი, სცენარი</p>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div class="arch on-mist">
+              <img src="assets/img/letters/translate.svg" width="880" height="880" alt="" />
+              <div>
+                <h3>თარგმანი</h3>
+                <p>დოკუმენტი, საიტი, სუბტიტრი</p>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div class="arch down on-client">
+              <img src="assets/img/letters/video.svg" width="880" height="880" alt="" />
+              <div>
+                <h3>ვიდეო</h3>
+                <p>გადაღება, მონტაჟი, ანიმაცია</p>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div class="arch on-ink">
+              <img src="assets/img/letters/photo.svg" width="880" height="880" alt="" />
+              <div>
+                <h3>ფოტო</h3>
+                <p>პროდუქტი, პორტრეტი, რეტუში</p>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div class="arch down on-free">
+              <img src="assets/img/letters/voice.svg" width="880" height="880" alt="" />
+              <div>
+                <h3>ხმა</h3>
+                <p>გახმოვანება, მუსიკა, პოდკასტი</p>
+              </div>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <section class="block services">
+        <div class="wrap">
+          <h2>ფასი და ვადა წინასწარ იცი</h2>
+          <p class="lead">აირჩიე სერვისი, რომელიც შენს ბიუჯეტსა და გეგმებს შეესაბამება.</p>
+          <ul class="cards">
+            <li>
+              <img src="assets/img/services/logo.svg" width="400" height="300" alt="" />
+              <h3>ლოგო კაფესთვის</h3>
+              <p><strong>250 ₾-დან</strong> <span>3 დღეში</span></p>
+            </li>
+            <li>
+              <img src="assets/img/services/site.svg" width="400" height="300" alt="" />
+              <h3>საიტი სასტუმროსთვის</h3>
+              <p><strong>900 ₾-დან</strong> <span>10 დღეში</span></p>
+            </li>
+            <li>
+              <img src="assets/img/services/photo.svg" width="400" height="300" alt="" />
+              <h3>პროდუქტის ფოტოგადაღება</h3>
+              <p><strong>200 ₾-დან</strong> <span>2 დღეში</span></p>
+            </li>
+            <li>
+              <img src="assets/img/services/video.svg" width="400" height="300" alt="" />
+              <h3>ვიდეოს მონტაჟი</h3>
+              <p><strong>120 ₾-დან</strong> <span>4 დღეში</span></p>
+            </li>
+          </ul>
+          <p class="note">სერვისები და ფასები საილუსტრაციოა.</p>
+        </div>
+      </section>
+
+      <section class="block sell" id="freelancers">
+        <div class="wrap">
+          <div>
+            <h2>აკეთე ის, რაც კარგად გამოგდის</h2>
+            <dl>
+              <div>
+                <dt>აჩვენე შენი ნამუშევრები</dt>
+                <dd>დაამატე საუკეთესო მაგალითები, რომ დამკვეთმა შენი სტილი დაინახოს.</dd>
+              </div>
+              <div>
+                <dt>ფასს შენ ადგენ</dt>
+                <dd>შენ წყვეტ, რა ღირს შენი სამუშაო და რამდენ დღეში დაასრულებ.</dd>
+              </div>
+              <div>
+                <dt>ყველა შეკვეთა ერთ ადგილასაა</dt>
+                <dd>ნახე, რომელი შეკვეთა დაემატა, რომელზე მუშაობ და რომელი დაასრულე.</dd>
+              </div>
+            </dl>
+            <a class="btn btn-ink" href="register.html">დაამატე სერვისი</a>
+          </div>
+
+          <figure class="board">
+            <figcaption>ჩემი შეკვეთები</figcaption>
+            <ul>
+              <li>
+                <b>ლოგო კაფესთვის</b><strong>250 ₾</strong>
+                <span class="state" style="--dot: #ff6a3d">ახალი</span>
+              </li>
+              <li>
+                <b>ბანერი მაღაზიისთვის</b><strong>120 ₾</strong>
+                <span class="state" style="--dot: var(--free)">მიმდინარე</span>
+              </li>
+              <li>
+                <b>შეფუთვა თაფლისთვის</b><strong>480 ₾</strong>
+                <span class="state" style="--dot: var(--client)">დასრულდა</span>
+              </li>
+            </ul>
+            <p class="sum"><span>სულ</span> <strong>850 ₾</strong></p>
+          </figure>
+        </div>
+      </section>
+
+      <section class="block how" id="how">
+        <h2 class="wrap">როგორ მუშაობს</h2>
+
+        <div class="deal">
+          <div class="deal-row roles wrap">
+            <p class="mine">დამკვეთი</p>
+            <span></span>
+            <p>ფრილანსერი</p>
+          </div>
+
+          <ol>
+            <li class="deal-row wrap">
+              <div class="side mine">
+                <h3>აირჩიე სერვისი</h3>
+                <p>შეადარე ფასები, ვადები და ნამუშევრები.</p>
+              </div>
+              <div class="thing" aria-hidden="true">
+                <img src="assets/img/services/logo.svg" width="400" height="300" alt="" />
+                <div><b>ლოგოს დიზაინი</b><span>250 ₾, 3 დღეში</span></div>
+              </div>
+              <div class="side">
+                <h3>დაამატე სერვისი</h3>
+                <p>დაწერე, რას აკეთებ, რა ღირს და რამდენ დღეში დაასრულებ.</p>
+              </div>
+            </li>
+            <li class="deal-row wrap">
+              <div class="side mine">
+                <h3>შეუკვეთე</h3>
+                <p>მიწერე ფრილანსერს, რა გჭირდება.</p>
+              </div>
+              <div class="thing" aria-hidden="true">
+                <span class="badge">
+                  <svg
+                    width="40"
+                    height="40"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path
+                      d="M4 5h16a1.5 1.5 0 0 1 1.5 1.5v9A1.5 1.5 0 0 1 20 17h-8l-5 4v-4H4a1.5 1.5 0 0 1-1.5-1.5v-9A1.5 1.5 0 0 1 4 5zM7 9.5h10M7 12.8h6"
+                    />
+                  </svg>
+                </span>
+                <div><b>ახალი შეკვეთა</b><span>ლოგო კაფესთვის</span></div>
+              </div>
+              <div class="side">
+                <h3>მიიღე შეკვეთა</h3>
+                <p>შეუთანხმდი დამკვეთს დეტალებზე.</p>
+              </div>
+            </li>
+            <li class="deal-row wrap">
+              <div class="side mine">
+                <h3>მიიღე ნამუშევარი</h3>
+                <p>შეამოწმე შედეგი და დაადასტურე.</p>
+              </div>
+              <div class="thing" aria-hidden="true">
+                <span class="badge badge-done">
+                  <svg width="60" height="60" viewBox="-30 -30 60 60">
+                    <circle r="29" fill="#fff" />
+                    <ellipse rx="13" ry="19" transform="rotate(32)" fill="#2a2bea" />
+                    <path
+                      fill="none"
+                      stroke="#fff"
+                      stroke-width="3.6"
+                      stroke-linecap="round"
+                      d="M8.5-13.5C-3-7 4 6-8 13.5"
+                    />
+                  </svg>
+                </span>
+                <div><b>ლოგო მზადაა</b><span>დამკვეთმა დაადასტურა</span></div>
+              </div>
+              <div class="side">
+                <h3>გაგზავნე ნამუშევარი</h3>
+                <p>გაუზიარე დამკვეთს შედეგი და მიიღე შეფასება.</p>
+              </div>
+            </li>
+          </ol>
+
+          <div class="deal-end">
+            <svg class="seam" viewBox="0 0 256 256" aria-hidden="true">
+              <path
+                fill="#2a2bea"
+                d="M50 161.82H60.35A33.82 33.82 0 0 0 128 161.82V94.18A33.82 33.82 0 0 1 195.65 94.18V900H50Z"
+              />
+              <path
+                fill="none"
+                stroke="#fff"
+                stroke-width="14.57"
+                d="M60.35-2000V161.82A33.82 33.82 0 0 0 128 161.82V94.18A33.82 33.82 0 0 1 195.65 94.18V900"
+              />
+            </svg>
+            <div class="ask ask-client mine">
+              <h2>საქმე გაქვს?</h2>
+              <p>იპოვე ფრილანსერი და შეუკვეთე.</p>
+              <a class="btn btn-white" href="register.html">ფრილანსერს ვეძებ</a>
+            </div>
+            <div class="ask ask-free">
+              <h2>საქმეს ეძებ?</h2>
+              <p>შესთავაზე სხვებს შენი სერვისი.</p>
+              <a class="btn btn-ink" href="register.html">ფრილანსერი ვარ</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <p>© 2026 Saqmeze</p>
+    </footer>
+
+    <script>
+      // Links in the phone menu jump within this page, so close the menu after a tap.
+      const menu = document.getElementById("menu");
+      menu.addEventListener("click", (event) => {
+        if (event.target.closest("a")) menu.hidePopover();
+      });
+    </script>
+  </body>
+</html>

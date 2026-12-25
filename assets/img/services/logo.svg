@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <clipPath id="cup"><path d="M160 88H308L292 252Q291 260 283 260H185Q177 260 176 252Z"/></clipPath>
+    <g id="bean"><ellipse rx="13" ry="19" transform="rotate(32)"/><path fill="none" stroke="#fff" stroke-width="3.6" stroke-linecap="round" d="M8.5-13.5C-3-7 4 6-8 13.5"/></g>
+  </defs>
+  <path fill="#C3D5FF" d="M0 0H400V300H0Z"/>
+  <path fill="#A9C3FF" d="M0 214H400V300H0Z"/>
+  <path fill="#15154F" opacity=".16" d="M280 260H400V222L298 196Z"/>
+  <g transform="rotate(-8 92 232)">
+    <path fill="#15154F" opacity=".16" d="M34 200h122a7 7 0 0 1 7 7v70a7 7 0 0 1-7 7H34a7 7 0 0 1-7-7v-70a7 7 0 0 1 7-7Z" transform="translate(9 8)"/>
+    <path fill="#2A2BEA" d="M34 200h122a7 7 0 0 1 7 7v70a7 7 0 0 1-7 7H34a7 7 0 0 1-7-7v-70a7 7 0 0 1 7-7Z"/>
+    <circle cx="62" cy="242" r="21" fill="#fff"/><use href="#bean" transform="translate(62 242) scale(.8)" fill="#2A2BEA"/>
+    <path stroke="#fff" stroke-width="7" stroke-linecap="round" d="M97 235H141"/><path stroke="#93B5FF" stroke-width="5" stroke-linecap="round" d="M97 251H125"/>
+  </g>
+  <g clip-path="url(#cup)">
+    <path fill="#fff" d="M150 80H320V270H150Z"/>
+    <path fill="#2A2BEA" d="M150 128H320V214H150Z"/>
+    <path fill="#fff" opacity=".22" d="M150 80H184L190 270H150Z"/>
+    <path fill="#15154F" opacity=".17" d="M262 80H320V270H254Z"/>
+  </g>
+  <circle cx="228" cy="171" r="29" fill="#fff"/><use href="#bean" transform="translate(228 171) scale(1.15)" fill="#2A2BEA"/>
+  <path fill="#15154F" d="M154 72H314a7 7 0 0 1 7 7v9a7 7 0 0 1-7 7H154a7 7 0 0 1-7-7v-9a7 7 0 0 1 7-7Z"/>
+  <path fill="#15154F" d="M170 49q1.5-9 11-9H287q9.5 0 11 9L302 74H166Z"/>
+  <path fill="#fff" opacity=".2" d="M178 50q1-4 5-4h26l-2 24h-32Z"/>
+</svg>
